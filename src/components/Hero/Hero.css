@@ -1,0 +1,279 @@
+
+.hero-section {
+  width: 100vw; /* Ensure full viewport width */
+  height: 94vh; /* Ensure full viewport height */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat; /* Ensure background image does not repeat */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  position: relative;
+  z-index: 0; /* Ensure hero section itself is not above the navbar */
+  color: #fff; /* Default text color, overridden by specific classes */
+  /* background-image: url("hero.webp"); */
+}
+
+.hero-desktop-content-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start; /* Align items to the top */
+  width: 100%;
+  height: 100%;
+  position: relative;
+  z-index: 1;
+}
+
+.hero-mobile-content-wrapper {
+  display: none; /* Hidden by default, shown on mobile */
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  position: relative;
+  z-index: 1;
+}
+
+.hero-mobile-image-container {
+  height: 30vh; /* Adjust as needed */
+  background-image: url("hero.webp");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+}
+
+.hero-mobile-image-container::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.3); /* Overlay for readability */
+  z-index: 0;
+}
+
+.hero-section::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.3); /* Further increased overlay darkness for strong contrast */
+  z-index: 0; /* Ensure overlay is above background image but below content */
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1; /* Ensure content is above the overlay */
+  max-width: 100%; /* Adjust max-width as needed */
+  padding: 20px; /* Ample padding */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #fff; /* Default text color for desktop */
+  margin-top: 100px; /* Move content down from the top */
+  /* Removed background-color, border-radius, and box-shadow to achieve transparent content area */
+}
+
+.hero-content-mobile-bg {
+  background-color: #fff; /* White background for mobile content */
+  color: #222; /* Darker text for white background */
+  padding: 20px;
+  border-radius: 0 0 12px 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.hero-content-mobile-bg .hero-title-main,
+.hero-content-mobile-bg .hero-quote-main {
+  color: #222; /* Dark text for white background */
+  text-shadow: none;
+}
+
+.hero-content-mobile-bg .hero-button-main {
+  background: #007b7f; /* Example button color */
+  color: #fff;
+  box-shadow: 0 4px 15px rgba(0, 123, 255, 0.2);
+}
+
+.hero-title-main {
+  font-size: 3.8em; /* Large and prominent title */
+  color: #ffffff; /* White color for maximum contrast */
+  margin-bottom: 25px;
+  font-weight: 800;
+  text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.9); /* Stronger text shadow for maximum contrast */
+}
+
+.hero-quote-main {
+  font-size: 1.5em; /* Readable quote size */
+  color: #f0f0f0; /* Slightly off-white for body text */
+  line-height: 1.6;
+  margin-bottom: 40px;
+  font-style: italic;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.8); /* Stronger text shadow */
+}
+
+.hero-button-main {
+   background: #007b7f;/* Prominent blue button */
+  color: white;
+  padding: 15px 35px;
+  border: none;
+  border-radius: 50px;
+  font-size: 1.2em;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+  box-shadow: 0 4px 15px rgba(0, 123, 255, 0.4);
+  text-shadow: none; /* Remove text shadow from button */
+}
+
+.hero-button-main:hover {
+  background-color: #0056b3;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(0, 123, 255, 0.6);
+}
+
+/* Existing styles for secondary hero elements (if any) */
+
+.hero-title {
+  font-size: 3.5rem; /* Larger font size for main title */
+  color: #ffffff; /* White color for better contrast */
+  font-weight: 700;
+  margin-bottom: 1rem;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.8); /* Stronger text shadow */
+  line-height: 1.2; /* Adjust line height for multiline title */
+}
+
+.hero-subtitle {
+  font-size: 1.5rem;
+  color: #e0e0e0; /* Light grey for better contrast */
+  margin-bottom: 2.5rem; /* Space between subtitle and containers */
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.7); /* Text shadow for contrast */
+}
+
+.hero-containers {
+  display: flex;
+  flex-wrap: nowrap; /* Keep containers in a single row on desktop */
+  justify-content: center;
+  gap: 20px; /* Space between containers */
+  margin-top: 20px;
+}
+
+.hero-container-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: rgba(255, 255, 255, 0.1); /* Subtle background for containers */
+  border-radius: 12px;
+  padding: 20px;
+  width: 180px; /* Fixed width for containers */
+  text-align: center;
+  transition: background-color 0.3s ease;
+}
+
+.hero-container-item:hover {
+  background-color: rgba(255, 255, 255, 0.2); /* Slightly more visible on hover */
+}
+
+.container-number {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #007bff; /* Blue color for numbers */
+  margin-bottom: 10px;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+.container-text {
+  font-size: 1.1rem;
+  color: #ffffff; /* White text for contrast */
+  line-height: 1.4;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.7);
+}
+
+.hero-quote {
+  font-size: 1.15rem;
+  color: #e0e0e0; /* Light grey for better contrast */
+  font-style: italic;
+  margin: 0;
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.7); /* Add text shadow for contrast */
+}
+
+.btn button {
+  background-color: transparent;
+  color: white;
+  padding: 0.8rem 2rem;
+  border: none;
+  border-radius: 50px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.7); /* Add text shadow for contrast */
+}
+
+.btn button:hover {
+  background-color: rgba(255, 255, 255, 0.1); /* Slightly visible background on hover for feedback */
+  transform: translateY(-2px);
+}
+
+/* Ensure the Navbar has a high z-index to stay on top */
+.navbar {
+  z-index: 100; 
+}
+
+/* Default: Desktop styles */
+.hero-section {
+  background-image: url("hero.webp");
+}
+
+.hero-mobile-content-wrapper {
+  display: none; /* Hide mobile content on desktop */
+}
+
+/* Mobile styles */
+@media (max-width: 768px) {
+  .hero-section {
+    background-image: none; /* Remove background image from hero-section on mobile */
+    height: auto;
+    min-height: auto;
+    padding: 0;
+  }
+
+  .hero-section::before {
+    display: none; /* Hide overlay on mobile */
+  }
+
+  .hero-desktop-content-wrapper {
+    display: none; /* Hide desktop content on mobile */
+  }
+
+  .hero-mobile-content-wrapper {
+    display: flex; /* Show mobile content on mobile */
+  }
+
+  .hero-content-mobile-bg .hero-title-main,
+  .hero-content-mobile-bg .hero-quote-main {
+    color: #222; /* Ensure text is dark on white background */
+  }
+
+  .hero-content-mobile-bg .hero-button-main {
+    color: #fff;
+  }
+}
+
+@media (max-width: 576px) {
+  .hero-mobile-image-container {
+    height: 25vh;
+  }
+}
+
+@media (max-width: 400px) {
+  .hero-mobile-image-container {
+    height: 20vh;
+  }
+}
