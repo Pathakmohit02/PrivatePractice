@@ -6,32 +6,32 @@ const TeamSection = () => {
     {
       name: "Ng Jia Yue",
       role: "MSc Speech and Language Pathology (NUS)",
-      img: "/public/team1.webp",
+      img: "/team1.webp",
     },
     {
       name: "Hilda Ching",
       role: "MSocSci Professional Counselling (Aust)",
-      img: "/public/team2.webp",
+      img: "/team2.webp",
     },
     {
       name: "Theresa Chan",
       role: "MSocSci Counselling (Aust)",
-      img: "/public/team3.webp",
+      img: "/team3.webp",
     },
     {
       name: "Priscilla Huang",
       role: "BSc. Occupational Therapy (Aust)",
-      img: "/public/team4.webp",
+      img: "/team4.webp",
     },
     {
       name: "Tristin Tan",
       role: "BSocSci Psychology & Communication Management (SMU)",
-      img: "/public/team5.webp",
+      img: "/team5.webp",
     },
     {
       name: "Tan Jie Ting",
       role: "BS Psychology & Business (NUS)",
-      img: "/public/team6.webp",
+      img: "/team6.webp",
     },
   ];
 

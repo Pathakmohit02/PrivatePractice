@@ -36,7 +36,7 @@
 
 .hero-mobile-image-container {
   height: 30vh; /* Adjust as needed */
-  background-image: url("hero.webp");
+  background-image: url("/hero.webp");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -228,7 +228,7 @@
 
 /* Default: Desktop styles */
 .hero-section {
-  background-image: url("hero.webp");
+  background-image: url("/hero.webp");
 }
 
 .hero-mobile-content-wrapper {
